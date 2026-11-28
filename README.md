@@ -1,2 +1,8 @@
 # whiskerworks-pricing-sdk
-WhiskerWorks pricing sdk: part of the cat-commerce platform
+
+Owns the **pricing** domain of WhiskerWorks.
+
+## Run
+```bash
+npm ci && npm run dev
+```
