@@ -1,5 +1,4 @@
 # Changelog
 
-## Sprint 5006 (2026-11-28 14:01)
-- mouse toy: cart service hardening
-- Retry policy aligned with platform defaults
+## Sprint 149
+- pricing-sdk: maintenance and dependency updates (2026-11-29 14:07)
