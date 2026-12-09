@@ -1,4 +1,4 @@
 # Changelog
 
-## Sprint 171
-- pricing-sdk: maintenance and dependency updates (2026-12-08 10:12)
+## Sprint 173
+- pricing-sdk: maintenance and dependency updates (2026-12-09 07:53)
