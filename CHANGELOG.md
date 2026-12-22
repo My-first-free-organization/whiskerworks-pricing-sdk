@@ -1,4 +1,4 @@
 # Changelog
 
-## 0.4.0
-- pricing improvements batch 3
+## Sprint 197
+- pricing-sdk: maintenance and dependency updates (2026-12-22 08:10)
